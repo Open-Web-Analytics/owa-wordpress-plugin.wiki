@@ -1,6 +1,6 @@
 # Installation 
 
-The WordPress plugin does not install the OWA software. Rather this integration plugin assumes that you have already installed an instance of OWA on either the same or a remote server.
+The WordPress plugin does not install the core OWA server software. Rather this integration plugin assumes that you have already installed an instance of OWA server accessible over the web on either the same or a remote server.
 
 ## Steps to Install
 
