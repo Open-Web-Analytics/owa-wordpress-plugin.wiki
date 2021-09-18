@@ -7,10 +7,10 @@ The WordPress plugin does not install the OWA software. Rather this integration 
 1. Download the plugin from the WordPress.org plugin repository.
 1. Activate the plugin
 1. Navigate to the plugin's admin page
-1. Input the public url of your OWA instance. Read this if you have not yet installed an OWA instance.
-1. Input your OWA admin user API key. (found within your OWA instance at Settings > Users > Edit).
-1. Save those settings
-1. Choose a website to track to use from the drop down list. If your website is not already present in the list then you need to add it to your OWA instance (Settings > Tracked Websites > Add)
+1. Input the public facing URL of your OWA server instance (ie https://somedomain.com/path/to/owa/). If you have not yet installed an OWA server instance please see the install documentation in the [OWA Server repository](https://github.com/Open-Web-Analytics/Open-Web-Analytics).
+1. Input your OWA Server user API key. This API key is found within your OWA server instance (Settings > Users > User > Edit).
+1. Save the configuration settings
+1. Choose a website to track to use from the drop down list. If your website is not already present in the list then you need to add it to your OWA server instance (Settings > Tracked Websites > Add).
 
 ## WordPress Theme Compatibility
 
