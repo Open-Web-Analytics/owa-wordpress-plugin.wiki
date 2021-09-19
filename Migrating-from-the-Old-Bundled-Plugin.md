@@ -8,7 +8,7 @@ There is now an official [OWA integration plugin for WordPress](https://wordpres
 - Send Tracking events from any number of Wordpress websites to a single instance of OWA Server.
 - Plugin communicates with OWA entirely over the web (no filesystem/php access required).
 
-== How to Migrate from the old Bundled plugin (wp_plugin.php)
+## How to Migrate from the old Bundled plugin (wp_plugin.php)
 
 1. [Install the new plugin](https://wordpress.org/plugins/open-web-analytics/) from the WordPress plugin repository
 2. Activate the new plugin (the new plugin will automatically disable the old plugin) 
