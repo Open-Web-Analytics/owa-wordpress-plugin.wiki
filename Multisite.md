@@ -4,6 +4,8 @@ Use a read-only password of an OWA user limited to the network's Properties: sit
 
 Opening the page fetches the Observation Profiles from OWA. Observation Profiles and sites that are new since the last save are marked until you save.
 
+The **Sites** table appears once OWA has listed the Observation Profiles for the network's endpoint and password. Saving a new endpoint or password fetches them again. If OWA cannot be reached later, the table shows the Observation Profiles last fetched.
+
 ## Two modes
 
 **Sites choose** (default). Each site picks its Observation Profile under OWA > Settings, from those that share its domain (`example.com`, `www.example.com` and `blog.example.com` share one).
