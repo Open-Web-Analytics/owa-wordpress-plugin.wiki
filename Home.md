@@ -7,6 +7,8 @@ The plugin adds the Open Web Analytics (OWA) tracking tag to a WordPress site's 
 
 ## OWA 1.x and 2.x
 
+The plugin detects which version the OWA server runs and shows only that version's settings. See [[Setup]].
+
 | | 1.x | 2.x (beta) |
 |---|---|---|
 | Authentication | API key and Secret Auth Key | Application password |

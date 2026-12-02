@@ -1,4 +1,4 @@
-On a multisite network with OWA 2.x, **Network Admin > OWA** sets one OWA Endpoint and Application Password for every site. Leave either empty to set up each site on its own.
+On a multisite network with OWA 2.x, **Network Admin > OWA** sets one OWA Server Endpoint and Application Password for every site. Leave either empty to set up each site on its own. The page refuses an endpoint whose server is OWA 1.x.
 
 Use a read-only password of an OWA user limited to the network's Properties: site admins can list every Observation Profile that user can see.
 
